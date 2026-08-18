@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/CmsSync.Api/CmsSync.Api.csproj" />
+    <Project Path="src/CmsSync.Core/CmsSync.Core.csproj" />
+    <Project Path="src/CmsSync.Infrastructure/CmsSync.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/CmsSync.IntegrationTests/CmsSync.IntegrationTests.csproj" />
+  </Folder>
+</Solution>

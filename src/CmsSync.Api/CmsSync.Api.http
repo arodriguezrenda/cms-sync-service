@@ -1,0 +1,41 @@
+@baseUrl = https://localhost:7192
+@cmsAuthorization = Basic Y21zLWluZ2VzdG9yOjU0ZWI5NDZkLWEyYTYtNGExMy1hMGYxLWU1MmRmNjgzNTY2Yg==
+@userAuthorization = Basic Y29udGVudC11c2VyOmNiODY3NmU0LWQxYmQtNGQyOC1hNmZiLTk2ZDkyZjYxMzAyNQ==
+@adminAuthorization = Basic Y29udGVudC1hZG1pbjo3OGVmN2ZhOC0xYjgzLTRiMGEtOTNiNi1iMDc0NmY1YTAwM2Q=
+
+POST {{baseUrl}}/cms/events
+Authorization: {{cmsAuthorization}}
+Content-Type: application/json
+
+[
+  {
+    "type": "publish",
+    "id": "article-100",
+    "payload": {
+      "title": "A private CMS article",
+      "category": "engineering"
+    },
+    "version": 1,
+    "timestamp": "2026-08-13T18:00:00Z"
+  }
+]
+
+###
+
+GET {{baseUrl}}/api/entities
+Authorization: {{userAuthorization}}
+
+###
+
+GET {{baseUrl}}/api/entities
+Authorization: {{adminAuthorization}}
+
+###
+
+PATCH {{baseUrl}}/api/entities/article-100/local-visibility
+Authorization: {{adminAuthorization}}
+Content-Type: application/json
+
+{
+  "disabled": true
+}

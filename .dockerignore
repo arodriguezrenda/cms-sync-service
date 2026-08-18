@@ -1,0 +1,10 @@
+.git
+.github
+.vs
+**/bin
+**/obj
+TestResults
+*.db
+*.db-shm
+*.db-wal
+README.md

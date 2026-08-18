@@ -1,0 +1,32 @@
+## .NET build output
+bin/
+obj/
+artifacts/
+
+## IDE files
+.vs/
+.vscode/
+*.suo
+*.user
+*.userosscache
+
+## Test output
+TestResults/
+coverage/
+*.coverage
+*.coveragexml
+
+## Local databases and logs
+*.db
+*.db-shm
+*.db-wal
+*.log
+
+## Local configuration
+.env
+.env.*
+!.env.example
+
+## Operating system files
+.DS_Store
+Thumbs.db
